@@ -1,2 +1,16 @@
-# Crop-Price-Prediction-Application
-Agri-Predict uses a Random Forest Regressor to forecast crop prices. It processes historical data through an ensemble of decision trees, reducing variance and overfitting. The FastAPI backend serves the pre-trained model to a Flutter frontend. It maps non-linear trends to provide stable, real-time predictions via a RESTful API.
+# crop_price_prediction_
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter lication.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter ](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
